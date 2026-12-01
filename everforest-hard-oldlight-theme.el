@@ -78,7 +78,7 @@
    `(fringe              ((t (:background ,everforest-hard-oldlight-bg :foreground ,everforest-hard-oldlight-silver))))
    `(region              ((t (:background ,everforest-hard-oldlight-gray :distant-foreground ,everforest-hard-oldlight-mono-2))))
    `(highlight           ((t (:background ,everforest-hard-oldlight-gray :distant-foreground ,everforest-hard-oldlight-mono-2))))
-   `(hl-line             ((t (:background ,everforest-hard-oldlight-visual :distant-foreground nil))))
+   `(hl-line             ((t (:background ,everforest-hard-oldlight-visual :distant-foreground unspecified))))
    `(header-line         ((t (:background ,everforest-hard-oldlight-black))))
    `(vertical-border     ((t (:background ,everforest-hard-oldlight-border :foreground ,everforest-hard-oldlight-border))))
    `(secondary-selection ((t (:background ,everforest-hard-oldlight-bg-1))))
@@ -187,7 +187,7 @@
 
    ;; isearch
    `(isearch        ((t (:foreground ,everforest-hard-oldlight-bg :background ,everforest-hard-oldlight-purple))))
-   `(isearch-fail   ((t (:foreground ,everforest-hard-oldlight-red :background nil))))
+   `(isearch-fail   ((t (:foreground ,everforest-hard-oldlight-red :background unspecified))))
    `(lazy-highlight ((t (:foreground ,everforest-hard-oldlight-purple :background ,everforest-hard-oldlight-bg-1 :underline ,everforest-hard-oldlight-purple))))
 
    ;; diff-hl (https://github.com/dgutov/diff-hl)
@@ -233,8 +233,8 @@
    `(helm-separator                    ((t (:background ,everforest-hard-oldlight-bg :foreground ,everforest-hard-oldlight-red))))
    `(helm-M-x-key                      ((t (:foreground ,everforest-hard-oldlight-orange))))
    `(helm-bookmark-addressbook         ((t (:foreground ,everforest-hard-oldlight-orange))))
-   `(helm-bookmark-directory           ((t (:foreground nil :background nil :inherit helm-ff-directory))))
-   `(helm-bookmark-file                ((t (:foreground nil :background nil :inherit helm-ff-file))))
+   `(helm-bookmark-directory           ((t (:foreground unspecified :background unspecified :inherit helm-ff-directory))))
+   `(helm-bookmark-file                ((t (:foreground unspecified :background unspecified :inherit helm-ff-file))))
    `(helm-bookmark-gnus                ((t (:foreground ,everforest-hard-oldlight-purple))))
    `(helm-bookmark-info                ((t (:foreground ,everforest-hard-oldlight-green))))
    `(helm-bookmark-man                 ((t (:foreground ,everforest-hard-oldlight-yellow))))
@@ -256,7 +256,7 @@
    `(helm-grep-finish                  ((t (:foreground ,everforest-hard-oldlight-green))))
    `(helm-grep-lineno                  ((t (:foreground ,everforest-hard-oldlight-mono-2))))
    `(helm-grep-finish                  ((t (:foreground ,everforest-hard-oldlight-red))))
-   `(helm-grep-match                   ((t (:foreground nil :background nil :inherit helm-match))))
+   `(helm-grep-match                   ((t (:foreground unspecified :background unspecified :inherit helm-match))))
    `(helm-swoop-target-line-block-face ((t (:background ,everforest-hard-oldlight-mono-3 :foreground "#222222"))))
    `(helm-swoop-target-line-face       ((t (:background ,everforest-hard-oldlight-mono-3 :foreground "#222222"))))
    `(helm-swoop-target-word-face       ((t (:background ,everforest-hard-oldlight-purple :foreground "#ffffff"))))
